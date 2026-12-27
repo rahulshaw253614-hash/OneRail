@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">OneRail</string>
+    <string name="app_subtitle">Sealdah Local • Demo Prototype</string>
+    <string name="demo_disclaimer">Demo ticket prototype — not valid for real railway travel.</string>
+    <string name="nav_book">Book</string>
+    <string name="nav_stations">Stations</string>
+    <string name="nav_history">History</string>
+    <string name="from_label">From Station</string>
+    <string name="to_label">To Station</string>
+    <string name="book_demo_ticket">Book Demo Ticket</string>
+    <string name="select_language">Language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिन्दी</string>
+</resources>

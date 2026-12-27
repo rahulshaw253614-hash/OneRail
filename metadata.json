@@ -1,0 +1,6 @@
+{
+  "name": "OneRail",
+  "description": "OneRail local suburban train ticket booking prototype for Sealdah Division with station search, fare calculator, Hindi & English support, booking history, and demo QR tickets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
